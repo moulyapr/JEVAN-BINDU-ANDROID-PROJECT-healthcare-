@@ -1,0 +1,25 @@
+# Jeeva-Bindu: Community-Based Blood Donor Directory
+
+## Project Overview
+Jeeva-Bindu is a healthcare application designed to act as a community-owned safety net, specifically for rural and taluka-level regions. The app serves as a rapid-response directory to bridge the gap between emergency blood requirements and verified local volunteers.
+
+## Key Features
+* **Location-First Matching:** Uses a proximity-based algorithm to find the nearest available donors, ensuring blood reaches hospitals within the "golden hour."
+* **Emergency Broadcasting:** Real-time alerts sent to local donors during critical blood shortages.
+* **Donor Eligibility Tracking:** Automatically tracks donor eligibility based on the 90-day medical interval rule.
+* **Interactive Mobilization:** Allows donors to confirm their availability instantly when an emergency request is broadcasted.
+* **Verified Directory:** A secure database of local volunteers to reduce response times in urgent situations.
+
+## Technical Stack
+* **Language:** Kotlin
+* **UI Framework:** Jetpack Compose
+* **Architecture:** MVVM (Model-View-ViewModel)
+* **Backend/Database:** [e.g., Firebase Realtime Database / Firestore]
+
+## Project Structure
+- `/app`: Contains the Kotlin source code, UI components, and business logic.
+- `/assets`: Graphics and icons used in the application.
+- `/gradle`: Build configuration files.
+
+## Goal
+The primary objective of Jeeva-Bindu is to reduce mortality rates in remote areas by providing a reliable and fast way to mobilize blood donors during emergencies.
